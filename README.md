@@ -1,3 +1,177 @@
+# Job Portal Application
+
+## Overview
+
+A full-stack Job Portal web application developed using Laravel, PHP, MySQL, Bootstrap, and JavaScript. The platform connects job seekers and employers by providing an easy-to-use interface for job posting, job searching, and application management.
+
+## Features
+
+### For Job Seekers
+
+* User Registration and Login
+* Profile Management
+* Browse and Search Jobs
+* Filter Jobs by Category and Location
+* Apply for Jobs Online
+* View Applied Jobs
+
+### For Employers
+
+* Employer Registration and Login
+* Create and Manage Company Profile
+* Post New Jobs
+* Edit and Delete Job Listings
+* View Job Applications
+* Manage Posted Jobs
+
+### Admin Features
+
+* Dashboard Management
+* Manage Users and Employers
+* Manage Job Listings
+* Monitor Platform Activities
+
+## Tech Stack
+
+* Backend: Laravel, PHP
+* Frontend: HTML, CSS, Bootstrap, JavaScript
+* Database: MySQL
+* Authentication: Laravel Authentication
+
+## Screenshots
+
+### Home Page
+
+<img width="1919" height="915" alt="Screenshot (110)" src="https://github.com/user-attachments/assets/ec322c1b-81b2-4e1d-876d-685377b04b64" />
+
+
+### Job Listings
+
+<img width="1907" height="940" alt="Screenshot (111)" src="https://github.com/user-attachments/assets/b20eefc2-9a52-4316-a22f-9e7804afa193" />
+
+
+### Job Details Page
+
+<img width="1887" height="949" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/837bcb1a-3168-48f0-b141-40cc6f5da61a" />
+
+
+### Login Page
+
+<img width="1920" height="936" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/a302bbca-9eaf-4e66-8a62-b50f50aca9f5" />
+
+
+### Ragister Page
+
+<img width="1917" height="966" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/31091ecf-0125-4fe1-b91e-5c90851786f9" />
+
+### Categories Pages
+
+<img width="1903" height="993" alt="Screenshot (115)" src="https://github.com/user-attachments/assets/c1ea8809-95de-4dc2-934d-3eb6e352d235" />
+
+### Latest Job Sectio
+
+<img width="1920" height="997" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/29f3acb7-d08f-46a5-9d35-1f6daaf39ea1" />
+
+## Installation
+
+## Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/job-portal.git
+cd job-portal
+```
+
+### 2. Install Dependencies
+
+```bash
+composer install
+npm install
+```
+
+### 3. Configure Environment File
+
+```bash
+cp .env.example .env
+```
+
+### 4. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 5. Configure Database Settings
+
+Update the `.env` file with your database credentials:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=job_portal
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 6. Run Database Migrations
+
+```bash
+php artisan migrate
+```
+
+### 7. Create Storage Link
+
+```bash
+php artisan storage:link
+```
+
+### 8. Build Frontend Assets
+
+```bash
+npm run build
+```
+
+For development:
+
+```bash
+npm run dev
+```
+
+### 9. Start the Development Server
+
+```bash
+php artisan serve
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:8000
+```
+
+
+
+
+## Project Highlights
+
+* Responsive and user-friendly interface
+* Secure authentication and authorization
+* Role-based access control
+* Dynamic job management system
+* Real-world recruitment workflow implementation
+
+## Author
+
+Mohammad Amir
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
